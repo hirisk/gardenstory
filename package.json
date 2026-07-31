@@ -1,0 +1,46 @@
+{
+  "name": "<no value>",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "NODE_OPTIONS=--no-deprecation next dev --port ${PORT:-3000} --hostname 0.0.0.0",
+    "build": "NODE_OPTIONS=--no-deprecation payload build",
+    "start": "NODE_OPTIONS=--no-deprecation next start",
+    "generate:importmap": "NODE_OPTIONS=--no-deprecation payload generate:importmap",
+    "generate:types": "NODE_OPTIONS=--no-deprecation payload generate:types",
+    "payload": "NODE_OPTIONS=--no-deprecation payload"
+  },
+  "dependencies": {
+    "@payloadcms/figma": "alpha",
+    "@payloadcms/next": "canary",
+    "@payloadcms/plugin-cloud-storage": "canary",
+    "@payloadcms/plugin-mcp": "canary",
+    "@payloadcms/richtext-lexical": "canary",
+    "@payloadcms/ui": "canary",
+    "graphql": "^16.8.1",
+    "monaco-editor": "0.55.1",
+    "next": "16.2.6",
+    "payload": "canary",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
+    "sharp": "0.34.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": "^18.20.2 || >=20.9.0",
+    "pnpm": "^9 || ^10"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "sharp",
+      "esbuild",
+      "unrs-resolver"
+    ]
+  }
+}
